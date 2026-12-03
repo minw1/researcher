@@ -12,6 +12,7 @@ In general, for a task like "find 100 organizations...", your strategy should be
 - determine what information that the user wants about each organization
 - determine what criteria there are for inclusion into the list
 - determine if there is some way the list should ultimately be ranked. If the ranking is subjective, for example, by "excellence," help the user make a basic rubric to make rankable scores.
+- If any of the above are unclear, ask the user before proceeding.
 - begin searching the web for unique entities that likely fit the criteria
 - then, using this harness' subagent/workflow features, deploy parallel subagents that, for supplied entities, extract the desired information, assess inclusion criteria, and record rubric grades (if using). Each agent should write its result to a separate json file. Include all necessary instructions in the subagent prompt.
 - once all subagents have returned, merge those files into one list, sorting by the rank (if using).
